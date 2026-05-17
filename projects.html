@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio - Projects</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+        color: #333;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      nav {
+        background-color: #222;
+        padding: 14px 0;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-size: 16px;
+      }
+
+      nav a:hover {
+        color: #f0a500;
+      }
+
+      nav a.active {
+        color: #f0a500;
+        border-bottom: 2px solid #f0a500;
+        padding-bottom: 4px;
+      }
+
+      .page-content {
+        padding: 60px 20px;
+        max-width: 900px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .page-content h2 {
+        font-size: 28px;
+        border-bottom: 2px solid #f0a500;
+        padding-bottom: 8px;
+        margin-bottom: 24px;
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+      }
+
+      .projectCard {
+        background-color: white;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 16px;
+        text-align: center;
+      }
+
+      .projectCard h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+
+      .projectCard p {
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 12px;
+      }
+
+      .projectCard a {
+        display: inline-block;
+        background-color: #f0a500;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 13px;
+      }
+
+      .projectCard a:hover {
+        background-color: #d4940a;
+      }
+
+      footer {
+        background-color: #222;
+        color: #aaa;
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+        margin-top: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="page-content">
+      <h2>My Projects</h2>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+
+    <footer>
+      <p>© 2026 John Bates. All rights reserved.</p>
+    </footer>
+
+    <script>
+      var projects = [
+        {
+          title: "Game Project",
+          description:
+            "Fire Fall is a wave shooter game, made in javascript, where you play as a clover trying to protect the forest from the fire.",
+          link: "https://eljeffexx.github.io/Game_Fire_Falls/",
+        },
+        {
+          title: "Pizza Delivery Tracker",
+          description: "Its a pizza delivery tracker...",
+          link: "https://jon-jon1.github.io/DSA2/",
+        },
+        {
+          title: "Traffic Light",
+          description: "Again, it's a traffic light...",
+          link: "https://jon-jon1.github.io/DSA/",
+        },
+        {
+          title: "Gym ad",
+          description:
+            "One of my very first assignments made with HTML and CSS",
+          link: "https://jon-jon1.github.io/Gym-Ad-1/",
+        },
+        {
+          title: "Book Club ad",
+          description:
+            "One of my very first assignments made with HTML and CSS",
+          link: "https://jon-jon1.github.io/Book-Club-Ad-1/",
+        },
+        {
+          title: "Image Gallery",
+          description:
+            "Its a bunch of images of twenty one pilots album covers",
+          link: "https://jon-jon1.github.io/Image-Gallery-1/",
+        },
+        {
+          title: "Dash Board Project",
+          description:
+            "I don't really know how to describe it. Just take a look I guess.",
+          link: "https://jon-jon1.github.io/Dashboard-Project/",
+        },
+        {
+          title: "Speakers List Project",
+          description:
+            "Its a bbunch of random names with descriptions of what they do or have done.",
+          link: "https://jon-jon1.github.io/Conference-Speakers-Project/",
+        },
+        {
+          title: "Grid Project",
+          description: "My first experience using grid. Its a magazine page!",
+          link: "https://jon-jon1.github.io/Grid_Project_1/",
+        },
+        {
+          title: "Text formater project",
+          description:
+            "One of my first uses of javascript arrays. It changes text in fun ways.",
+          link: "https://jon-jon1.github.io/Practice-Assignment-1/",
+        },
+        {
+          title: "Bookshelf Manager project",
+          description: "Its a digital bookshelf",
+          link: "https://jon-jon1.github.io/Practice-Assignment-2/",
+        },
+        {
+          title: "Expense Tracker project",
+          description: "Its like the bookshelf one but with expenses",
+          link: "https://jon-jon1.github.io/Advertisement-Project-3/",
+        },
+        {
+          title: "Text formater project",
+          description:
+            "One of my first uses of javascript arrays. It changes text in fun ways.",
+          link: "https://jon-jon1.github.io/Practice-Assignment-1/",
+        },
+      ];
+
+      var grid = document.getElementById("projectsGrid");
+
+      for (var i = 0; i < projects.length; i++) {
+        var card = document.createElement("div");
+        card.className = "projectCard";
+
+        var title = document.createElement("h3");
+        title.textContent = projects[i].title;
+
+        var desc = document.createElement("p");
+        desc.textContent = projects[i].description;
+
+        var link = document.createElement("a");
+        link.textContent = "Visit Site";
+        link.href = projects[i].link;
+        link.target = "_blank";
+
+        card.appendChild(title);
+        card.appendChild(desc);
+        card.appendChild(link);
+
+        grid.appendChild(card);
+      }
+    </script>
+  </body>
+</html>

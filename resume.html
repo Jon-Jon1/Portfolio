@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio - Resume</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+        color: #333;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      nav {
+        background-color: #222;
+        padding: 14px 0;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-size: 16px;
+      }
+
+      nav a:hover {
+        color: #f0a500;
+      }
+
+      nav a.active {
+        color: #f0a500;
+        border-bottom: 2px solid #f0a500;
+        padding-bottom: 4px;
+      }
+
+      .page-content {
+        padding: 60px 20px;
+        max-width: 900px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .page-content h2 {
+        font-size: 28px;
+        border-bottom: 2px solid #f0a500;
+        padding-bottom: 8px;
+        margin-bottom: 24px;
+      }
+
+      .resume-name {
+        font-size: 32px;
+        font-weight: bold;
+        margin-bottom: 4px;
+      }
+
+      .resume-tagline {
+        font-size: 15px;
+        color: #666;
+        margin-bottom: 6px;
+      }
+
+      .resume-contact {
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 30px;
+      }
+
+      .resume-section-title {
+        font-size: 16px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 6px;
+        margin-bottom: 16px;
+        margin-top: 30px;
+        color: #f0a500;
+      }
+
+      .resume-entry {
+        margin-bottom: 18px;
+      }
+
+      .resume-entry h4 {
+        font-size: 15px;
+        margin: 0 0 2px;
+      }
+
+      .resume-entry span {
+        font-size: 13px;
+        color: #888;
+      }
+
+      .resume-entry p {
+        font-size: 14px;
+        color: #555;
+        margin: 6px 0 0;
+      }
+
+      .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 30px;
+      }
+
+      .skill {
+        background-color: #222;
+        color: white;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 14px;
+      }
+
+      footer {
+        background-color: #222;
+        color: #aaa;
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+        margin-top: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html" class="active">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="page-content">
+      <h2>Resume</h2>
+
+      <div class="resume-name">John Bates</div>
+      <div class="resume-tagline">
+        Student at West-MEC in the Web Development Program
+      </div>
+      <div class="resume-contact">
+        johnmbates10@email.com &nbsp;|&nbsp; (602) 620-3340 &nbsp;|&nbsp;
+        Suprise, AZ
+      </div>
+
+      <div class="resume-section-title">Education</div>
+
+      <div class="resume-entry">
+        <h4>West-MEC</h4>
+        <span>2027 &nbsp;|&nbsp; Glendale, AZ</span>
+        <p>Web Development</p>
+      </div>
+
+      <div class="resume-section-title">Experience</div>
+
+      <div class="resume-entry">
+        <h4>Server &nbsp;—&nbsp; Solstice Senior Living</h4>
+        <span>Sept 2025 – April 2026</span>
+        <p>
+          I served food, took orders, cleaned and set the dining room, and
+          cleaned the kitchen.
+        </p>
+      </div>
+
+      <div class="resume-entry">
+        <h4>CEO & CFO &nbsp;—&nbsp; Suga Shack</h4>
+        <span>Oct 2024 – Current</span>
+        <p>
+          Bake, market, sell, and eat delicious treats. As well as manage
+          expenses and income.
+        </p>
+      </div>
+
+      <div class="resume-section-title">Skills</div>
+
+      <div class="skills-list">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Pianist</span>
+        <span class="skill"></span>
+      </div>
+
+      <div class="resume-section-title">Certifications</div>
+
+      <div class="resume-entry">
+        <h4>HTML</h4>
+        <span>2025 &nbsp;|&nbsp; West-MEC</span>
+      </div>
+
+      <div class="resume-entry">
+        <h4>CSS</h4>
+        <span>2025 &nbsp;|&nbsp; West-MEC</span>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Your Name. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
